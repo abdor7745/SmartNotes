@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "95786330602",
+    "firebase_url": "https://smartnotes-98cd2-default-rtdb.europe-west1.firebasedatabase.app",
+    "project_id": "smartnotes-98cd2",
+    "storage_bucket": "smartnotes-98cd2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:95786330602:android:beeb04dba546d1ec332a93",
+        "android_client_info": {
+          "package_name": "com.example.smartnotes"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "95786330602-sc6idk81m5o95h4eat5u52t0mobtl734.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCh0wI4Rd2EEZNfgGj_Z32aTAWTH7G5AsA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "95786330602-sc6idk81m5o95h4eat5u52t0mobtl734.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

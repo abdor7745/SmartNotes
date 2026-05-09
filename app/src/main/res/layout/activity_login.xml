@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="32dp"
+        android:gravity="center_horizontal">
+
+        <!-- Espace haut -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="60dp"/>
+
+        <!-- Titre principal -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Bienvenue"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            android:textColor="#1A1A2E"
+            android:layout_marginBottom="8dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Connectez-vous à votre compte pour continuer"
+            android:textSize="15sp"
+            android:textColor="#9E9E9E"
+            android:layout_marginBottom="48dp"/>
+
+        <!-- Champ Email -->
+        <EditText
+            android:id="@+id/etEmail"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:hint="Address e-mail"
+            android:inputType="textEmailAddress"
+            android:background="@drawable/field_background"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:textColor="#1A1A2E"
+            android:textColorHint="#BDBDBD"
+            android:textSize="15sp"
+            android:layout_marginBottom="14dp"/>
+
+        <!-- Champ Mot de passe -->
+        <EditText
+            android:id="@+id/etPassword"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:hint="Mot de passe (6 caractères minimum)"
+            android:inputType="textPassword"
+            android:background="@drawable/field_background"
+            android:paddingStart="18dp"
+            android:paddingEnd="18dp"
+            android:textColor="#1A1A2E"
+            android:textColorHint="#BDBDBD"
+            android:textSize="15sp"
+            android:layout_marginBottom="28dp"/>
+
+        <!-- Bouton Login avec dégradé -->
+        <Button
+            android:id="@+id/btnLogin"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="Connexion"
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:background="@drawable/gradient_button"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- Séparateur OR -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:layout_marginBottom="24dp">
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"
+                android:background="#EEEEEE"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="  OU  "
+                android:textSize="13sp"
+                android:textColor="#BDBDBD"/>
+
+            <View
+                android:layout_width="0dp"
+                android:layout_height="1dp"
+                android:layout_weight="1"
+                android:background="#EEEEEE"/>
+
+        </LinearLayout>
+
+        <!-- Lien inscription -->
+        <TextView
+            android:id="@+id/tvGoRegister"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Pas encore de compte ? S'inscrire"
+            android:textColor="#7F77DD"
+            android:textSize="14sp"
+            android:padding="8dp"/>
+
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <integer-array name="noteColors">
+        <item>0xFFFFFFFF</item>
+        <item>0xFFF0EEFF</item>
+        <item>0xFFFFEEF0</item>
+        <item>0xFFEEF8F0</item>
+        <item>0xFFFFF8EE</item>
+        <item>0xFFEEF4FF</item>
+    </integer-array>
+</resources>
